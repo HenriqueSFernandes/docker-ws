@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Flask Demo</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 40px;
+      }
+
+      input {
+        padding: 6px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Hello, {{ name }}!</h1>
+    <p>
+      This page is rendered dynamically using <strong>Python (Flask)</strong>.
+    </p>
+
+    <form action="/" method="get">
+      <label>Say hello to:</label>
+      <input type="text" name="name" placeholder="Enter your name" />
+      <button type="submit">Go</button>
+    </form>
+
+    <p>Try a dynamic route: <a href="/add/5/7">/add/5/7</a></p>
+  </body>
+</html>
